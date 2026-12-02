@@ -1,0 +1,14 @@
+{
+  "name": "waf",
+  "owner": { "name": "WAF Basketball Analytics", "url": "https://wafbasketballanalytics.com" },
+  "metadata": { "description": "WAF Basketball Analytics skills for coaches and analysts" },
+  "plugins": [
+    {
+      "name": "waf-scouting",
+      "source": "./",
+      "description": "Basketball scouting reports, game plans, player cards and game-day sheets in the WAF format from Synergy exports, box scores or stat sheets.",
+      "category": "sports",
+      "keywords": ["basketball", "scouting", "synergy", "coaching", "waf"]
+    }
+  ]
+}

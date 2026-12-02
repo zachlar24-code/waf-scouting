@@ -1,0 +1,9 @@
+{
+  "name": "waf-scouting",
+  "version": "1.0.0",
+  "description": "Basketball scouting reports, game plans, player cards and game-day sheets in the WAF format from Synergy exports, box scores or stat sheets.",
+  "author": { "name": "WAF Basketball Analytics", "url": "https://wafbasketballanalytics.com" },
+  "homepage": "https://github.com/zachlar24-code/waf-scouting",
+  "repository": "https://github.com/zachlar24-code/waf-scouting",
+  "keywords": ["basketball", "scouting", "synergy", "coaching", "waf"]
+}
